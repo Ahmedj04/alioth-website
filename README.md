@@ -1,20 +1,19 @@
 # AliothDigital website
 
-## Deploying the canonical URL fix on Hostinger
+## Deploying the technical SEO fixes on Hostinger
 
 The preferred homepage is `https://aliothdigital.com/`. The root `.htaccess`
-permanently redirects explicit `/index.html` requests and the production `www`
-hostname to that address. Other pages keep their paths, query strings are
-preserved, and HTTP requests are upgraded to HTTPS. Localhost and the test
-subdomain are excluded from these redirects.
+permanently redirects explicit `/index.html` requests to that URL, redirects
+`/sitemap.html` to `/sitemap.xml`, and normalises production HTTP and `www`
+requests to HTTPS on the non-www hostname. Redirects preserve query strings.
 
 1. In Hostinger hPanel, open the production website's **File Manager**, then
    its `public_html` directory.
 2. Download a copy of the existing hosted `.htaccess`. If it contains other
    hosting rules, retain those and put this checkout's rewrite rules above them.
    Remove the old rule that returns 404 for homepage query strings.
-3. Upload the updated root HTML files and the three HTML files in `blog/`,
-   keeping their directory structure. Their homepage links now point to `/`.
+3. Upload the new WebP files in `images/` and `images/blog/` before deploying the
+   updated HTML, `css/style.css`, and `robots.txt`. Keep their directory structure.
 4. Save the `.htaccess` changes and purge the website/CDN cache if enabled.
 5. Verify the responses below, then rerun the SEO audit. Google Search Console's
    URL Inspection can be used to request a fresh crawl of the preferred homepage.
@@ -28,8 +27,16 @@ subdomain are excluded from these redirects.
 | `https://www.aliothdigital.com/services.html` | 301 to `https://aliothdigital.com/services.html` |
 | `https://aliothdigital.com/index.html?utm_source=test` | 301 to `https://aliothdigital.com/?utm_source=test` |
 | `https://aliothdigital.com/?utm_source=test` | 200 |
+| `https://www.aliothdigital.com/sitemap.html` | 301 directly to `https://aliothdigital.com/sitemap.xml` |
+| `https://aliothdigital.com/sitemap.xml` | 200 with an XML content type |
+| `https://aliothdigital.com/blog/nonexistent-page.html` | 404 with the site's custom error page |
+| `https://aliothdigital.com/default.php` | 404 with the site's custom error page |
+| `https://aliothdigital.com/thank-you.html` | 200 with a `noindex` meta tag and crawling allowed by `robots.txt` |
+| `https://aliothdigital.com/images/landing-hero.webp` | 200 with `Content-Type: image/webp` |
 
 Check redirects in browser developer tools under **Network**, with caching
 disabled, or with `curl -I URL`. A plain Python static preview server does not
 execute `.htaccess`; actual redirect responses must be checked on Apache or
-Hostinger after deployment. Keep the existing canonical tags and sitemap URLs.
+Hostinger after deployment. Use a full GET to check 404 content and `noindex`
+tags. Review sitemap processing and the priority landing pages in Search
+Console after deployment.
