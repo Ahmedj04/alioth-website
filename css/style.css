@@ -31,9 +31,10 @@
   --navy: #003580;
   --orange: #FF6600;
   --slate: #5C6B7A;
-  --topline-height: 0px;
+  --topline-height: 36px;
+  --topline-offset: var(--topline-height);
   --site-header-height: 82px;
-  --site-chrome-height: calc(var(--topline-height) + var(--site-header-height));
+  --site-chrome-height: calc(var(--topline-offset) + var(--site-header-height));
 }
 
 * {
@@ -73,7 +74,7 @@ body {
   -webkit-font-smoothing: antialiased;
   letter-spacing: -.01em;
   overflow-x: hidden;
-  padding-top: var(--site-chrome-height)
+  padding-top: calc(var(--topline-height) + var(--site-header-height))
 }
 
 ::selection {
@@ -344,7 +345,7 @@ body {
 .topline {
   display: block;
   position: fixed;
-  top: 0;
+  top: calc(var(--topline-offset) - var(--topline-height));
   right: 0;
   left: 0;
   z-index: 6001;
@@ -359,11 +360,32 @@ body {
 
 .topline .container {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
-  gap: 24px;
   height: 100%;
   padding-block: 0
+}
+
+.topline-phone {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  color: var(--white);
+  font-size: .8125rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: none;
+}
+
+.topline-phone:hover,
+.topline-phone:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.topline-phone:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
 }
 
 .nav {
@@ -516,7 +538,7 @@ body {
 
 .site-header {
   position: fixed;
-  top: var(--topline-height);
+  top: var(--topline-offset);
   right: 0;
   left: 0;
   z-index: 6000;
@@ -3431,12 +3453,7 @@ body {
 
 @media(max-width:800px) {
   .topline .container {
-    font-size: .65rem;
-    padding-block: 0
-  }
-
-  .topline .container span:last-child {
-    display: none
+    justify-content: center;
   }
 
   .brand img {
@@ -4758,7 +4775,7 @@ body {
     position: fixed !important;
     inset: 0 !important;
     width: 100vw !important;
-    height: 100dvh !important;
+    height: calc(100dvh - var(--topline-offset)) !important;
     max-height: none !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
@@ -5196,26 +5213,41 @@ body {
 }
 
 /* ========================================
-   FOOTER CTA
+   FOOTER CONTACT
 ======================================== */
 
-.footer > .container > .footer-grid > div:first-child .btn.primary {
-  display: inline-flex;
-  width: auto;
-  min-width: 0;
-  padding: 13px 18px;
-  margin-top: 6px;
-  border-radius: 999px;
-  font-size: .76rem;
-  font-weight: 800;
-  line-height: 1;
-  white-space: nowrap;
-  box-shadow: 0 8px 24px rgba(255, 102, 0, .20);
+.footer-contact {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  margin-top: 20px;
+  padding-inline-start: 14px;
+  border-inline-start: 2px solid rgba(0, 205, 255, .55);
+  color: #b0bdc5;
+  font-size: .9rem;
+  font-style: normal;
 }
 
-.footer > .container > .footer-grid > div:first-child .btn.primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(255, 102, 0, .26);
+.footer .footer-contact a {
+  max-width: 100%;
+  padding: 3px 0;
+  color: var(--white);
+  font-size: inherit;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .42);
+  text-underline-offset: .22em;
+}
+
+.footer .footer-contact a:hover,
+.footer .footer-contact a:focus-visible {
+  color: var(--cyan);
+  text-decoration-color: currentColor;
+}
+
+.footer-contact span {
+  margin-top: 2px;
 }
 
 /* ========================================
@@ -5230,7 +5262,7 @@ body {
   margin-top: 50px;
   padding-top: 22px;
   color: #7f8b91;
-  font-size: .67rem;
+  font-size: .75rem;
   line-height: 1.5;
 }
 
@@ -5289,7 +5321,6 @@ body {
 
 @media (max-width: 520px) {
   .footer-bottom {
-    font-size: .64rem;
     gap: 10px;
   }
 

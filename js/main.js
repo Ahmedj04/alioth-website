@@ -18,14 +18,28 @@
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Sticky header background on scroll ---------- */
+  /* ---------- Sticky header and phone ribbon ---------- */
   function initHeader() {
     var header = document.querySelector("[data-header]");
     if (!header) return;
+
+    var ribbon = document.querySelector(".topline");
+    var root = document.documentElement;
+    var ribbonHeight = ribbon ? ribbon.offsetHeight : 0;
+    var ribbonOffset = ribbonHeight;
+
     function onScroll() {
-      if (window.scrollY > 12) header.classList.add("scrolled");
-      else header.classList.remove("scrolled");
+      var scrollY = Math.max(0, window.scrollY);
+      header.classList.toggle("scrolled", scrollY > 12);
+
+      var nextOffset = Math.max(0, ribbonHeight - scrollY);
+      if (nextOffset === ribbonOffset) return;
+
+      ribbonOffset = nextOffset;
+      root.style.setProperty("--topline-offset", ribbonOffset + "px");
+      ribbon.inert = ribbonOffset === 0;
     }
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
