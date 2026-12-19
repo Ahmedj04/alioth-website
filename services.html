@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/alioth.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=editorial-72">
+  <link rel="stylesheet" href="css/style.css?v=editorial-80">
 </head>
 
 <body id="top" class="services-page">
@@ -170,137 +170,215 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span>
         </nav>
-        <div class="services-intro__row">
-        <h1 id="services-title">Services</h1>
-        <nav class="service-category-nav" aria-label="Service categories">
-          <a href="#compete">Bid &amp; tenders <span aria-hidden="true">&darr;</span></a>
-          <a href="#build">Recruitment <span aria-hidden="true">&darr;</span></a>
-          <a href="#grow">Digital &amp; IT <span aria-hidden="true">&darr;</span></a>
-        </nav>
+      </div>
+      <div class="container services-intro__row">
+        <div class="services-intro__header">
+          <p class="eyebrow services-intro__eyebrow">Capabilities &amp; solutions</p>
+          <h1 id="services-title">Services</h1>
+          <p class="services-intro__lead">Strategic expertise across bid writing, specialist recruitment, and digital innovation.</p>
+          <p class="services-intro__sub">We help organisations compete for contracts, build high-performing teams, and scale digital operations with predictable, evidence-led delivery.</p>
         </div>
+        <nav class="service-category-nav" aria-label="Service categories">
+          <a class="service-category-card" href="#compete">
+            <div class="service-category-card__body">
+              <span class="service-category-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><circle cx="10" cy="14" r="2.5"/><path d="m8.5 16-1 4 2.5-1.2L12.5 20l-1-4"/><line x1="14.5" y1="13" x2="17" y2="13"/><line x1="14.5" y1="16" x2="17" y2="16"/></svg>
+              </span>
+              <div class="service-category-card__text">
+                <strong>Bid &amp; tenders</strong>
+                <p>Bid writing, compliance &amp; strategic tender management.</p>
+                <span class="service-category-card__cta">Explore <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5v9M4 8.5l4 4 4-4"/></svg></span>
+              </div>
+            </div>
+          </a>
+          <a class="service-category-card" href="#build">
+            <div class="service-category-card__body">
+              <span class="service-category-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="2.5"/><path d="M7.5 14a4.5 4.5 0 0 1 9 0"/><circle cx="6" cy="11" r="1.8"/><path d="M2.5 17a3.5 3.5 0 0 1 5-3.1"/><circle cx="18" cy="11" r="1.8"/><path d="M21.5 17a3.5 3.5 0 0 0-5-3.1"/><path d="M6.5 20.5a5.5 5.5 0 0 1 11 0"/></svg>
+              </span>
+              <div class="service-category-card__text">
+                <strong>Recruitment</strong>
+                <p>IT staffing, talent sourcing &amp; contract team building.</p>
+                <span class="service-category-card__cta">Explore <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5v9M4 8.5l4 4 4-4"/></svg></span>
+              </div>
+            </div>
+          </a>
+          <a class="service-category-card" href="#grow">
+            <div class="service-category-card__body">
+              <span class="service-category-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m9 11-2 2 2 2"/><path d="m15 11 2 2-2 2"/><line x1="13" y1="10" x2="11" y2="16"/><polyline points="16 3 21 3 21 8"/></svg>
+              </span>
+              <div class="service-category-card__text">
+                <strong>Digital &amp; IT</strong>
+                <p>Software, SEO, web development &amp; AI automation.</p>
+                <span class="service-category-card__cta">Explore <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5v9M4 8.5l4 4 4-4"/></svg></span>
+              </div>
+            </div>
+          </a>
+        </nav>
       </div>
     </section>
 
-    <section class="section paper2" id="compete" tabindex="-1">
+    <section class="section paper2" id="compete" aria-labelledby="compete-title" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">COMPETE</span>
-            <h2 class="title">Bid support from<br><em>opportunity to submission.</em></h2>
+            <h2 class="title" id="compete-title">Bid support from<br><em>opportunity to submission.</em></h2>
           </div>
-          <p>Our tender management services help UK organisations assess opportunities, develop responses and prepare
-            for submission. Choose the service that fits your stage, or combine support across the bid.</p>
+          <p>Turn a tender pack into a clear response plan, stronger evidence and a submission your team can stand
+            behind. Choose the service that fits your stage, or combine support across the bid.</p>
         </div>
-        <div class="bento-services">
-          <a class="bento bento-large reveal" href="tender-analysis.html"><span>01</span>
+        <div class="service-cards">
+          <a class="service-card" href="tender-analysis.html">
             <h3>Tender analysis</h3>
-            <p>Work with a tender consultant to assess eligibility, evaluation criteria, gaps in your evidence and
-              delivery risks before deciding whether to bid.</p><strong>Explore &#8599;</strong>
+            <p>Review the buyer’s requirements, deadlines, evaluation criteria, evidence gaps and delivery risks to
+              decide whether the opportunity is worth pursuing.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="bid-development.html"><span>02</span>
-            <h3>Bid development</h3>
-            <p>Bid writing services for tender responses and method statements, with evidence matched to the buyer’s
-              evaluation criteria.</p>
-            <strong>Explore &#8599;</strong>
+          <a class="service-card" href="bid-development.html">
+            <h3>Bid strategy &amp; development</h3>
+            <p>Shape a practical response structure and clear response themes, then write persuasive proposals and method
+              statements aligned to the evaluation criteria and your evidence.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="compliance-qa.html"><span>03</span>
+          <a class="service-card" href="compliance-qa.html">
             <h3>Compliance &amp; QA</h3>
-            <p>Review instructions, question coverage, mandatory requirements, attachments, consistency and presentation
-              before submission.</p><strong>Explore &#8599;</strong>
+            <p>Check instructions, page limits, mandatory requirements, attachments, consistency and any unanswered
+              requirements before submission.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="bid-planning-submission.html"><span>04</span>
+          <a class="service-card" href="bid-development.html">
+            <h3>PQQ / SQ &amp; frameworks</h3>
+            <p>Support for common UK procurement routes, supplier questionnaires and pre-qualification responses backed
+              by clear evidence.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
+          </a>
+          <a class="service-card" href="bid-planning-submission.html">
             <h3>Bid planning &amp; submission</h3>
-            <p>Get bid management support to track deadlines, assign responsibilities, coordinate reviews and approvals,
-              and prepare your tender for submission.</p><strong>Explore &#8599;</strong>
+            <p>Agree responsibilities, review points and deadlines, and bring the final pieces together before the
+              deadline without last-minute chaos.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="upload-tender.html"><span>05</span>
+          <a class="service-card service-card--upload" href="upload-tender.html">
             <h3>Upload a tender</h3>
-            <p>Share the tender pack and deadline so the appropriate bid support route can be discussed.</p>
-            <strong>Explore &#8599;</strong>
+            <p>Share the tender pack and deadline so we can recommend the right bid support route.</p>
+            <span class="service-card__action" aria-hidden="true">Upload tender <span>↗</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="build" tabindex="-1">
+    <section class="section" id="build" aria-labelledby="build-title" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">BUILD</span>
-            <h2 class="title">Recruitment support<br><em>for different hiring needs.</em></h2>
+            <h2 class="title" id="build-title">Recruitment support<br><em>for different hiring needs.</em></h2>
           </div>
           <p>The Recruitment &amp; Talent service is split into focused routes so you can bring in the support you need
             without treating every hiring requirement the same way.</p>
         </div>
-        <div class="bento-services">
-          <a class="bento bento-large reveal" href="recruitment.html"><span>01</span>
+        <div class="service-cards">
+          <a class="service-card" href="recruitment.html">
             <h3>Recruitment</h3>
             <p>Role briefing, job profile refinement, candidate sourcing, screening, shortlisting and interview
-              coordination.</p><strong>Explore &#8599;</strong>
+              coordination.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="it-staffing.html"><span>02</span>
+          <a class="service-card" href="it-staffing.html">
             <h3>IT staffing</h3>
             <p>Technical staffing across software, cloud, cyber security, data, DevOps, IT support and technical
-              delivery.</p><strong>Explore &#8599;</strong>
+              delivery.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="talent-sourcing.html"><span>03</span>
+          <a class="service-card" href="talent-sourcing.html">
             <h3>Talent sourcing</h3>
             <p>Targeted candidate search, market mapping and profile development for teams that need additional sourcing
-              capacity.</p><strong>Explore &#8599;</strong>
+              capacity.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="candidate-screening.html"><span>04</span>
+          <a class="service-card" href="candidate-screening.html">
             <h3>Candidate screening</h3>
             <p>Structured CV review, eligibility questions, screening calls and requirement matching against agreed
-              criteria.</p><strong>Explore &#8599;</strong>
+              criteria.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="contract-staffing.html"><span>05</span>
+          <a class="service-card" href="contract-staffing.html">
             <h3>Contract staffing</h3>
             <p>Flexible support for temporary, project-based and fixed-term requirements where additional capability is
-              needed.</p><strong>Explore &#8599;</strong>
+              needed.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="section paper2" id="grow" tabindex="-1">
+    <section class="section paper2" id="grow" aria-labelledby="grow-title" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">GROW</span>
-            <h2 class="title">Digital expertise<br><em>aligned with your business.</em></h2>
+            <h2 class="title" id="grow-title">Digital expertise<br><em>aligned with your business.</em></h2>
           </div>
           <p>Access the digital capabilities your business needs, with support tailored to your priorities and stage of development.</p>
         </div>
-        <div class="bento-services">
-          <a class="bento bento-large reveal" href="digital-marketing.html"><span>01</span>
+        <div class="service-cards">
+          <a class="service-card" href="digital-marketing.html">
             <h3>Digital marketing</h3>
-            <p>SEO, content, campaigns and customer acquisition with a clear commercial purpose.</p><strong>Explore
-              &#8599;</strong>
+            <p>SEO, content, campaigns and customer acquisition with a clear commercial purpose.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="web-development.html"><span>02</span>
-            <h3>Website &amp; e-commerce development</h3>
-            <p>Business websites, membership sites and online stores, from planning through launch.</p><strong>Explore &#8599;</strong>
+          <a class="service-card" href="web-development.html">
+            <h3>Website &amp; e&#8209;commerce development</h3>
+            <p>Business websites, membership sites and online stores, from planning through launch.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="ai-solutions.html"><span>03</span>
+          <a class="service-card" href="ai-solutions.html">
             <h3>AI &amp; automation</h3>
-            <p>Useful automation that removes repetitive work and helps people move faster.</p><strong>Explore
-              &#8599;</strong>
+            <p>Useful automation that removes repetitive work and helps people move faster.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="software-it-services.html"><span>04</span>
+          <a class="service-card" href="software-it-services.html">
             <h3>Software &amp; IT</h3>
-            <p>Custom applications, systems integration and ongoing support for existing sites and tools.</p><strong>Explore &#8599;</strong>
+            <p>Custom applications, systems integration and ongoing support for existing sites and tools.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
-          <a class="bento reveal" href="graphic-design.html"><span>05</span>
+          <a class="service-card" href="graphic-design.html">
             <h3>Creative &amp; content</h3>
-            <p>Brand, design and video that make the business easier to understand.</p><strong>Explore &#8599;</strong>
+            <p>Brand, design and video that make the business easier to understand.</p>
+            <span class="service-card__action" aria-hidden="true">Explore service <span>↗</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="section dark statement">
-      <div class="container narrow">
-        <span class="kicker">Our commitment</span>
-        <h2>Accountable delivery.<br><em>Clear communication.</em></h2>
-        <p>Every engagement begins with an agreed scope, defined responsibilities and a clear delivery plan. We provide regular progress updates, involve you at key decisions and remain accountable for the quality of our work.</p>
-        <a class="btn light" href="contact.html">Discuss your requirements &#8599;</a>
+    <section class="section home-close" id="cta" aria-labelledby="close-title">
+      <div class="container">
+        <div class="section-head" data-scroll-reveal>
+          <div>
+            <p class="section-index">Work with us</p>
+            <h2 class="title" id="close-title">How can we help?</h2>
+          </div>
+        </div>
+        <div class="home-close__panel dark" data-scroll-reveal>
+          <nav class="home-close__routes" aria-label="Ways to work with us">
+            <a href="upload-tender.html">
+              <div><strong>Upload a tender</strong><p>Share your tender documents and deadline.</p></div>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="contact.html?route=recruitment#enquiry">
+              <div><strong>Discuss a hire</strong><p>Tell us about the role you need to fill.</p></div>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="contact.html?route=grow#enquiry">
+              <div><strong>Plan a digital project</strong><p>Outline your website, software or marketing needs.</p></div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </nav>
+          <div class="home-close__contact">
+            <h3>Our commitment</h3>
+            <p>We agree the scope, responsibilities and deadlines with you upfront. We keep you updated and involve you in key decisions.</p>
+            <a class="btn" href="contact.html">Talk to us <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
   </main>

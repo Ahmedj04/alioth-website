@@ -12,7 +12,7 @@
     <link rel="icon" href="icons/alioth.png" />
     <link rel="manifest" href="site.webmanifest" />
     <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/style.css?v=editorial-72" />
+    <link rel="stylesheet" href="css/style.css?v=editorial-87" />
 <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -222,8 +222,8 @@
         </section>
 
         <section class="section">
-            <div class="container service-layout">
-                <div class="service-sticky">
+            <div class="container service-overview">
+                <div class="section-head">
                     <span class="kicker">What our recruitment support can include</span>
                     <h2>Support shaped around the actual requirement.</h2>
                     <p>
@@ -231,10 +231,9 @@
                         of the
                         organisation rather than relying on a generic candidate list.
                     </p>
-                    <a class="btn dark" href="contact.html?route=recruitment">Discuss a Vacancy →</a>
                 </div>
-                <div>
-                    <div class="service-block">
+                <div class="sector-grid tender-deliverables related-services">
+                    <div class="sector">
                         <h3>Role briefing</h3>
                         <p>
                             Understanding the position, required experience, responsibilities, working arrangements and
@@ -242,31 +241,32 @@
                             criteria.
                         </p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Job profile refinement</h3>
                         <p>Helping clarify the role description and key requirements before search activity begins.</p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Candidate sourcing</h3>
                         <p>Identifying potential candidates through relevant channels and targeted search.</p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Initial screening</h3>
                         <p>Reviewing CVs and candidate information against the agreed criteria.</p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Shortlisting</h3>
                         <p>Presenting candidates whose background appears relevant to the role requirements.</p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Interview coordination</h3>
                         <p>Supporting communication and scheduling between candidates and the hiring team.</p>
                     </div>
-                    <div class="service-block">
+                    <div class="sector">
                         <h3>Hiring process support</h3>
                         <p>Maintaining communication through the agreed stages of the recruitment process.</p>
                     </div>
                 </div>
+                <a class="btn dark" href="contact.html?route=recruitment">Discuss a Vacancy →</a>
             </div>
         </section>
 
@@ -303,33 +303,33 @@
                         candidate list.
                     </p>
                 </div>
-                <div class="talent-steps">
-                    <div class="talent-step">
-                        <span class="num">01</span>
+                <ol class="bid-timeline">
+                    <li>
+                        <b aria-hidden="true">01</b>
                         <h3>Understand the vacancy</h3>
                         <p>We discuss the role, team, essential criteria and recruitment priorities.</p>
-                    </div>
-                    <div class="talent-step">
-                        <span class="num">02</span>
+                    </li>
+                    <li>
+                        <b aria-hidden="true">02</b>
                         <h3>Build the search criteria</h3>
                         <p>We translate the brief into a clear candidate profile.</p>
-                    </div>
-                    <div class="talent-step">
-                        <span class="num">03</span>
+                    </li>
+                    <li>
+                        <b aria-hidden="true">03</b>
                         <h3>Source and screen</h3>
                         <p>Potential candidates are reviewed against the agreed requirements.</p>
-                    </div>
-                    <div class="talent-step">
-                        <span class="num">04</span>
+                    </li>
+                    <li>
+                        <b aria-hidden="true">04</b>
                         <h3>Shortlist</h3>
                         <p>Relevant candidate profiles are shared for your review.</p>
-                    </div>
-                    <div class="talent-step">
-                        <span class="num">05</span>
+                    </li>
+                    <li>
+                        <b aria-hidden="true">05</b>
                         <h3>Support the next stage</h3>
                         <p>We can help coordinate interviews and maintain communication through the process.</p>
-                    </div>
-                </div>
+                    </li>
+                </ol>
             </div>
         </section>
 
@@ -366,7 +366,7 @@
                     <p>Practical answers about scope, candidate availability, screening and hiring responsibilities.</p>
                 </div>
                 <div class="faq-accordion">
-                  <details class="faq-collapse">
+                  <details name="page-faq" open class="faq-collapse">
                     <summary class="faq-collapse__trigger">
                       <span>What types of roles can you recruit for?</span>
                       <span class="faq-collapse__icon" aria-hidden="true"></span>
@@ -375,7 +375,7 @@
                       <p> Support can be provided across a range of professional and technical roles, subject to the agreed brief and available recruitment capability. </p>
                     </div>
                   </details>
-                  <details class="faq-collapse">
+                  <details name="page-faq" class="faq-collapse">
                     <summary class="faq-collapse__trigger">
                       <span>Do you guarantee that a vacancy will be filled?</span>
                       <span class="faq-collapse__icon" aria-hidden="true"></span>
@@ -384,7 +384,7 @@
                       <p> No. Candidate availability, market conditions, role requirements and employer decisions all affect recruitment outcomes. Our role is to support the search and screening process professionally. </p>
                     </div>
                   </details>
-                  <details class="faq-collapse">
+                  <details name="page-faq" class="faq-collapse">
                     <summary class="faq-collapse__trigger">
                       <span>Can you work on one vacancy only?</span>
                       <span class="faq-collapse__icon" aria-hidden="true"></span>
@@ -393,7 +393,7 @@
                       <p> Yes. Recruitment support can be provided for individual vacancies or multiple roles depending on your requirements. </p>
                     </div>
                   </details>
-                  <details class="faq-collapse">
+                  <details name="page-faq" class="faq-collapse">
                     <summary class="faq-collapse__trigger">
                       <span>Can you support urgent hiring?</span>
                       <span class="faq-collapse__icon" aria-hidden="true"></span>
@@ -406,8 +406,8 @@
             </div>
         </section>
 
-        <section class="section dark">
-            <div class="container">
+        <section class="section service-close">
+            <div class="container dark">
                 <div class="section-head">
                     <div>
                         <span class="kicker">Hiring for a new role?</span>

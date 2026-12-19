@@ -10,7 +10,7 @@
 <link rel="icon" href="icons/alioth.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=editorial-72">
+<link rel="stylesheet" href="css/style.css?v=editorial-88">
 </head>
 <body id="top" class="conversion-page tender-page">
 <!-- site-header:start -->
@@ -177,11 +177,23 @@
     <div>
       <span class="kicker">What happens next</span>
       <h2 class="title">We start with the documents.</h2>
-      <div class="process" style="margin-top:35px">
-        <div class="step"><b>01</b><h3>Review</h3><p>We look at the opportunity, requirements and deadline.</p></div>
-        <div class="step"><b>02</b><h3>Understand</h3><p>We identify what needs answering and what evidence matters.</p></div>
-        <div class="step"><b>03</b><h3>Respond</h3><p>We come back with practical next steps and the best route.</p></div>
-      </div>
+      <ol class="bid-timeline bid-timeline--vertical">
+          <li>
+              <b aria-hidden="true">01</b>
+              <h3>Review</h3>
+              <p>We look at the opportunity, requirements and deadline.</p>
+          </li>
+          <li>
+              <b aria-hidden="true">02</b>
+              <h3>Understand</h3>
+              <p>We identify what needs answering and what evidence matters.</p>
+          </li>
+          <li>
+              <b aria-hidden="true">03</b>
+              <h3>Respond</h3>
+              <p>We come back with practical next steps and the best route.</p>
+          </li>
+      </ol>
     </div>
     <form class="form" action="https://formsubmit.co/hello@aliothdigital.com" method="POST" enctype="multipart/form-data" data-validate>
       <input type="hidden" name="_subject" value="Tender upload &mdash; AliothDigital">
@@ -238,14 +250,17 @@
     </form>
   </div>
 </section>
-<section class="section paper2">
-  <div class="container">
+<section class="section service-close" aria-labelledby="tender-meeting">
+  <div class="container dark">
     <div class="section-head">
-      <div><span class="kicker">Need to talk first?</span><h2 class="title">That's fine.</h2></div>
-      <p>Use the meeting button to select COMPETE, BUILD, GROW or JUST TALK and discuss your requirements.</p>
+      <div>
+        <span class="kicker">Tender support</span>
+        <h2 class="title" id="tender-meeting">Prefer to talk before uploading?</h2>
+      </div>
+      <p>Tell us about the tender and your deadline. We can help you decide which documents to share and what support you need.</p>
     </div>
     <div class="hero-actions">
-      <a class="btn dark" data-meeting href="/contact.html#book-meeting">Start a meeting &#8599;</a>
+      <a class="btn primary" data-meeting href="/contact.html#book-meeting">Start a meeting <span aria-hidden="true">&#8599;</span></a>
     </div>
   </div>
 </section>
