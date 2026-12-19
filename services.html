@@ -11,98 +11,160 @@
   <link rel="canonical" href="https://aliothdigital.com/services.html">
   <link rel="icon" href="icons/alioth.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261207-footer-contact-style">
+  <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=editorial-56">
 </head>
 
-<body>
-
-  <div class="topline">
-    <div class="container">
-      <a class="topline-phone" href="tel:+442046524534">Call +44 2046524534</a>
-    </div>
-  </div>
-
-  <header class="site-header" data-header>
-    <div class="container nav">
-      <a aria-label="AliothDigital home" class="brand" href="/"><img alt="AliothDigital"
-          src="images/alioth-logo.png" /></a>
-      <button class="menu" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu"
-        data-menu-toggle>
-        <span></span><span></span>
-      </button>
-      <nav id="primary-navigation" aria-label="Primary navigation" class="navlinks">
-        <div class="navdrop" data-navdrop>
-          <button type="button" aria-expanded="false" aria-haspopup="true" aria-controls="services-menu"
-            data-services-toggle>
-            <span>Services</span><span class="nav-chevron" aria-hidden="true"></span>
-          </button>
-          <div id="services-menu" class="dropdown mega-menu" role="menu" aria-hidden="true">
-            <div class="mega-intro">
-              <span class="kicker">How we help</span>
-              <h3>Three routes. <em>One team.</em></h3>
-              <p>
-                Choose the outcome first. We will help you work out the route, the next step and the right level of
-                support.
-              </p>
-              <a class="text-link" href="services.html">View all services <span>↗</span></a>
-            </div>
-            <div class="mega-group compete">
-              <span class="mega-index">01</span><span class="mega-label">COMPETE</span>
-              <h4>Bid &amp; Tender Management</h4>
-              <p>Make the opportunity easier to understand, shape and submit.</p>
-              <a href="tender-analysis.html"><strong>Tender analysis</strong><small>Pre-bid assessment · fit ·
-                  compliance · risk</small></a><a href="bid-development.html"><strong>Bid
-                  development</strong><small>Planning · response development</small></a><a
-                href="compliance-qa.html"><strong>Compliance &amp; QA</strong><small>Compliance check · consistency ·
-                  presentation</small></a><a href="bid-planning-submission.html"><strong>Bid planning &amp;
-                  submission</strong><small>Timetables · responsibilities · readiness · upload preparation</small></a><a
-                href="upload-tender.html"><strong>Upload a tender</strong><small>Send the pack and deadline. Start with
-                  the opportunity.</small></a>
-            </div>
-            <div class="mega-group build">
-              <span class="mega-index">02</span><span class="mega-label">BUILD</span>
-              <h4>Recruitment &amp; Talent</h4>
-              <p>Recruitment support focused on relevant skills, experience and role requirements.</p>
-              <a href="recruitment.html"><strong>Recruitment</strong><small>End-to-end recruitment support</small></a><a
-                href="it-staffing.html"><strong>IT staffing</strong><small>Technical talent for specialist
-                  teams</small></a><a href="talent-sourcing.html"><strong>Talent sourcing</strong><small>Targeted
-                  candidate search and market mapping</small></a><a href="candidate-screening.html"><strong>Candidate
-                  screening</strong><small>Structured review against agreed criteria</small></a><a
-                href="contract-staffing.html"><strong>Contract staffing</strong><small>Flexible project and temporary
-                  capacity</small></a>
-            </div>
-            <div class="mega-group grow">
-              <span class="mega-index">03</span><span class="mega-label">GROW</span>
-              <h4>Digital, Software &amp; IT</h4>
-              <p>Practical digital capability for businesses that want to move forward.</p>
-              <div class="mega-links">
-                <a href="digital-marketing.html"><strong>Digital marketing</strong><small>SEO · content ·
-                    campaigns</small></a><a href="web-development.html"><strong>Web &amp;
-                    software</strong><small>Websites · platforms · integrations</small></a><a
-                  href="ai-solutions.html"><strong>AI &amp; automation</strong><small>AI solutions &middot; workflow automation</small></a><a href="software-it-services.html"><strong>Software &amp; IT
-                    services</strong><small>Support · systems · maintenance</small></a><a
-                  href="graphic-design.html"><strong>Creative &amp; content</strong><small>Brand · design ·
-                    video</small></a>
+<body id="top" class="services-page">
+<!-- site-header:start -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="site-brand" href="/" aria-label="Alioth Digital Studios home">
+      <img src="/images/alioth-logo.png" alt="" width="500" height="220">
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="/services.html">Services</a>
+      <a href="/work.html">Work</a>
+      <a href="/about.html">About</a>
+      <a href="/blog.html">Insights</a>
+    </nav>
+    <a class="header-contact" href="/contact.html">Contact <span aria-hidden="true">↗</span></a>
+    <details class="site-menu" data-site-menu>
+      <summary class="menu-trigger"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></summary>
+      <div class="menu-panel">
+        <div class="container menu-panel__inner">
+          <nav class="menu-grid" aria-label="Explore Alioth Digital">
+            <div class="menu-capability">
+              <a class="menu-heading" href="/services.html#compete">
+                <span class="menu-icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </span>
+                <span class="menu-heading__text">
+                  <span class="menu-heading__title">Compete <svg class="menu-arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+                  <span class="menu-heading__desc">Bid &amp; tender management</span>
+                </span>
+              </a>
+              <div class="menu-links">
+                <a class="menu-item" href="/tender-analysis.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  <span>Tender analysis</span>
+                </a>
+                <a class="menu-item" href="/bid-development.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                  <span>Bid development</span>
+                </a>
+                <a class="menu-item" href="/compliance-qa.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  <span>Compliance &amp; QA</span>
+                </a>
+                <a class="menu-item" href="/bid-planning-submission.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                  <span>Bid planning &amp; submission</span>
+                </a>
+                <a class="menu-item" href="/upload-tender.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <span>Upload a tender</span>
+                </a>
               </div>
             </div>
-            <div class="mega-footer">
-              <span>Not sure what you need?</span><a href="contact.html?route=just-talk">Just talk to us
-                <span>↗</span></a>
+            <div class="menu-capability">
+              <a class="menu-heading" href="/services.html#build">
+                <span class="menu-icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span class="menu-heading__text">
+                  <span class="menu-heading__title">Build <svg class="menu-arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+                  <span class="menu-heading__desc">Specialist staffing &amp; teams</span>
+                </span>
+              </a>
+              <div class="menu-links">
+                <a class="menu-item" href="/recruitment.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>Recruitment</span>
+                </a>
+                <a class="menu-item" href="/it-staffing.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                  <span>IT staffing</span>
+                </a>
+                <a class="menu-item" href="/talent-sourcing.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  <span>Talent sourcing</span>
+                </a>
+                <a class="menu-item" href="/candidate-screening.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>
+                  <span>Candidate screening</span>
+                </a>
+                <a class="menu-item" href="/contract-staffing.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  <span>Contract staffing</span>
+                </a>
+              </div>
             </div>
-          </div>
+            <div class="menu-capability">
+              <a class="menu-heading" href="/services.html#grow">
+                <span class="menu-icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                </span>
+                <span class="menu-heading__text">
+                  <span class="menu-heading__title">Grow <svg class="menu-arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+                  <span class="menu-heading__desc">Digital marketing &amp; technology</span>
+                </span>
+              </a>
+              <div class="menu-links">
+                <a class="menu-item" href="/digital-marketing.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                  <span>Digital marketing &amp; SEO</span>
+                </a>
+                <a class="menu-item" href="/web-development.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+                  <span>Web development</span>
+                </a>
+                <a class="menu-item" href="/software-it-services.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  <span>Software &amp; IT services</span>
+                </a>
+                <a class="menu-item" href="/ai-solutions.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  <span>AI &amp; automation</span>
+                </a>
+                <a class="menu-item" href="/graphic-design.html">
+                  <svg class="menu-item__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                  <span>Creative &amp; content</span>
+                </a>
+              </div>
+            </div>
+            <div class="menu-support">
+              <p class="menu-support__eyebrow">Need Immediate Support?</p>
+              <a class="menu-support__cta" href="/contact.html#book-meeting">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Book a meeting</span>
+                <svg class="menu-arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg>
+              </a>
+              <a class="menu-support__phone" href="tel:+442046524534">
+                <span class="menu-icon-badge menu-icon-badge--sm" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="menu-support__phone-text">
+                  <strong>+44 2046524534</strong>
+                  <small>Talk to an expert</small>
+                </span>
+              </a>
+              <div class="menu-support__links">
+                <a href="/services.html">All services <svg class="menu-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></a>
+                <a href="/work.html">Selected work <svg class="menu-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></a>
+                <a href="/blog.html">Insights &amp; news <svg class="menu-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></a>
+              </div>
+            </div>
+          </nav>
         </div>
-<a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a
-          href="contact.html">Contact</a><a class="navcta" href="contact.html">Start a conversation <span>↗</span></a>
-      </nav>
-    </div>
-  </header>
+      </div>
+    </details>
+  </div>
+</header>
+<!-- site-header:end -->
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="page-hero services-intro" aria-labelledby="services-title">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -119,7 +181,7 @@
       </div>
     </section>
 
-    <section class="section paper2" id="compete">
+    <section class="section paper2" id="compete" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">COMPETE</span>
@@ -159,7 +221,7 @@
       </div>
     </section>
 
-    <section class="section" id="build">
+    <section class="section" id="build" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">BUILD</span>
@@ -198,7 +260,7 @@
       </div>
     </section>
 
-    <section class="section paper2" id="grow">
+    <section class="section paper2" id="grow" tabindex="-1">
       <div class="container">
         <div class="section-head">
           <div><span class="kicker">GROW</span>
@@ -243,90 +305,80 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <img alt="AliothDigital Studios" src="images/alioth-logo.png">
-          <p>Bid &amp; tender management, recruitment and digital growth, delivered with clear responsibilities, professional communication and a focus on your business objectives.</p>
-          <address class="footer-contact">
-            <a href="mailto:hello@aliothdigital.com">hello@aliothdigital.com</a>
-            <a href="tel:+442046524534">+44 2046524534</a>
-            <span>86&ndash;90 Paul Street, London EC2A 4NE</span>
-          </address>
-          <nav class="footer-socials" aria-label="Social media">
-            <a href="https://www.linkedin.com/company/aliothdigitalstudios/" target="_blank" rel="noopener noreferrer" aria-label="Alioth Digital Studios on LinkedIn (opens in a new tab)" title="LinkedIn">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M5.4 8.4H2.2V22h3.2V8.4ZM3.8 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM22 13.6c0-4.1-2.2-5.7-4.8-5.7a4.2 4.2 0 0 0-3.8 2.1V8.4h-3.2V22h3.2v-7.5c0-2 1-3.4 2.8-3.4 1.7 0 2.5 1.1 2.5 3.4V22H22v-8.4Z"/></svg>
-            </a>
-            <a href="https://www.facebook.com/profile.php?id=100078944193031" target="_blank" rel="noopener noreferrer" aria-label="Alioth Digital Studios on Facebook (opens in a new tab)" title="Facebook">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M14.1 22v-9.1h3.1l.5-3.5h-3.6V7.2c0-1 .3-1.7 1.8-1.7h1.9V2.4a25 25 0 0 0-2.8-.2c-2.8 0-4.7 1.7-4.7 4.8v2.4H7.2v3.5h3.1V22h3.8Z"/></svg>
-            </a>
-            <a href="https://www.instagram.com/aliothdigitalstudios/" target="_blank" rel="noopener noreferrer" aria-label="Alioth Digital Studios on Instagram (opens in a new tab)" title="Instagram">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            </a>
-          </nav>
-        </div>
-        <div>
-          <h4>Compete</h4>
-          <a href="tender-analysis.html">Tender Analysis</a>
-          <a href="bid-development.html">Bid Development</a>
-          <a href="compliance-qa.html">Compliance &amp; QA</a>
-          <a href="bid-planning-submission.html">Bid Planning &amp; Submission</a>
-          <a href="upload-tender.html">Upload a Tender</a>
-        </div>
-        <div>
-          <h4>Build</h4>
-          <a href="recruitment.html">Recruitment</a>
-          <a href="it-staffing.html">IT Staffing</a>
-          <a href="talent-sourcing.html">Talent Sourcing</a>
-          <a href="candidate-screening.html">Candidate Screening</a>
-          <a href="contract-staffing.html">Contract Staffing</a>
-        </div>
-        <div>
-          <h4>Grow</h4>
-          <a href="digital-marketing.html">Digital Marketing</a>
-          <a href="web-development.html">Web &amp; Software</a>
-          <a href="ai-solutions.html">AI &amp; Automation</a>
-          <a href="software-it-services.html">Software &amp; IT Services</a>
-          <a href="graphic-design.html">Creative &amp; Content</a>
-        </div>
+<!-- site-footer:start -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" aria-label="Alioth Digital Studios home"><img src="/images/alioth-logo.png" alt="" width="500" height="220" loading="lazy"></a>
+        <p>Bid &amp; tender management, recruitment and digital growth, delivered with clear responsibilities, professional communication and a focus on your business objectives.</p>
       </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 Alioth Digital Studios. All rights reserved.</span>
-        <span>Registered in England No. 14610211</span>
-        <span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a
-            href="accessibility.html">Accessibility</a></span>
+      <nav aria-label="Business capabilities">
+        <h2>Capabilities</h2>
+        <a href="/services.html#compete">Compete</a><a href="/services.html#build">Build</a><a href="/services.html#grow">Grow</a>
+        <a href="/upload-tender.html">Upload a tender</a>
+      </nav>
+      <nav aria-label="Company information">
+        <h2>Company</h2>
+        <a href="/about.html">About</a><a href="/work.html">Work</a><a href="/blog.html">Insights</a><a href="/contact.html">Contact</a>
+      </nav>
+      <div>
+        <h2>Get in touch</h2>
+        <address class="footer-contact">
+          <a href="mailto:hello@aliothdigital.com">hello@aliothdigital.com</a>
+          <a href="tel:+442046524534">+44 2046524534</a>
+          <span>86–90 Paul Street, London EC2A 4NE</span>
+        </address>
+        <nav class="footer-socials" aria-label="Social media">
+          <a href="https://www.linkedin.com/company/aliothdigitalstudios/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+              <path fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1.5 7.5h3v9h-3v-9Zm1.5-5a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3Zm3.5 5h2.85v1.2c.6-.95 1.55-1.4 2.8-1.4 2.6 0 3.35 1.65 3.35 3.9v5.3h-3v-4.8c0-1.1-.25-1.95-1.4-1.95-1.1 0-1.6.8-1.6 1.95v4.8h-3v-9Z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100078944193031" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.2 21.5v-8.2h2.9l.45-3.25H14.2V7.9c0-.95.27-1.6 1.67-1.6h1.8V3.4a21 21 0 0 0-2.6-.15c-2.58 0-4.35 1.57-4.35 4.47v2.33H7.8v3.25h2.92v8.2h3.48Z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/aliothdigitalstudios/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.6" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </nav>
       </div>
     </div>
-  </footer>
-
-  <div aria-label="Cookie notice" class="cookie" id="cookieBanner" role="dialog">
-    <p>We use essential website storage by default. We do not load advertising cookies. <a
-        href="privacy.html"><u>Privacy</u></a></p>
-    <div class="cookie-actions"><button data-cookie>Dismiss</button><button class="accept" data-cookie>Okay</button>
+    <div class="footer-bottom">
+      <span>© 2026 Alioth Digital Studios · Registered in England No. 14610211</span>
+      <nav aria-label="Legal information"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/accessibility.html">Accessibility</a></nav>
+      <a class="top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </div>
+</footer>
 
-  <div aria-hidden="true" class="meeting-panel" id="meetingPanel">
-    <div class="meeting-card">
-      <button aria-label="Close" class="close" data-close-meeting type="button">&times;</button>
-      <span class="kicker">Start a meeting</span>
-      <h2 class="title">What would you like to talk about?</h2>
-      <p class="muted">Tell us about your objectives and requirements. We will help you identify the appropriate service and level of support.</p>
-      <div class="meeting-options">
-        <a class="meeting-option" href="contact.html?route=proposal"><b>COMPETE</b><span>I have a tender, ITT, RFP or
-            proposal.</span></a>
-        <a class="meeting-option" href="contact.html?route=recruitment"><b>BUILD</b><span>I need to hire
-            someone.</span></a>
-        <a class="meeting-option" href="contact.html?route=grow"><b>GROW</b><span>I need digital or marketing
-            help.</span></a>
-        <a class="meeting-option" href="contact.html?route=just-talk"><b>JUST TALK</b><span>I'm figuring it out and want
-            a conversation.</span></a>
-      </div>
+<aside aria-label="Cookie notice" class="cookie" id="cookieBanner" hidden>
+  <p>We use essential website storage. <a href="/privacy.html">Privacy notice</a></p>
+  <button class="btn" data-cookie type="button">Dismiss</button>
+</aside>
+
+<dialog class="meeting-panel" id="meetingPanel" aria-labelledby="meeting-title">
+  <div class="meeting-card">
+    <button aria-label="Close meeting options" class="close" data-close-meeting type="button" autofocus>×</button>
+    <p class="kicker">Start a meeting</p>
+    <h2 id="meeting-title">What would you like to discuss?</h2>
+    <div class="meeting-options">
+      <a href="/contact.html?route=proposal#enquiry"><b>Compete</b><span>I have a tender or proposal.</span></a>
+      <a href="/contact.html?route=recruitment#enquiry"><b>Build</b><span>I need to hire someone.</span></a>
+      <a href="/contact.html?route=grow#enquiry"><b>Grow</b><span>I need digital or marketing help.</span></a>
+      <a href="/contact.html?route=just-talk#enquiry"><b>Just talk</b><span>I would like an initial conversation.</span></a>
     </div>
+    <a class="text-link" href="/contact.html#book-meeting">Book a time directly <span aria-hidden="true">↗</span></a>
   </div>
-
-  <script src="js/main.js?v=20261207-ribbon-scroll"></script>
+</dialog>
+<script src="/js/main.js?v=editorial-3" defer></script>
+<!-- site-footer:end -->
 </body>
 
 </html>

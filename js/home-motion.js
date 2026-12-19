@@ -1,0 +1,108 @@
+(() => {
+  "use strict";
+
+  const stack = document.querySelector(".capability-stack");
+  if (!stack) return;
+
+  const cards = Array.from(stack.children);
+  const earlierCards = cards.slice(0, -1);
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let frame;
+
+  function scrollProgress(value) {
+    return Math.min(1, Math.max(0, value));
+  }
+
+  function updateMotion() {
+    frame = undefined;
+    const viewportHeight = window.innerHeight;
+    const motionAllowed = !reducedMotion.matches;
+    const stackBounds = stack.getBoundingClientRect();
+    const inView = motionAllowed && stackBounds.bottom > 0 && stackBounds.top < viewportHeight;
+    const bounds = inView ? cards.map((card) => card.getBoundingClientRect()) : [];
+    const artworkRestLine = viewportHeight * .25;
+    let totalProgress = 0;
+
+    cards.forEach((card, index) => {
+      const box = bounds[index];
+      const approach = box && box.bottom > 0 && box.top < viewportHeight
+        ? scrollProgress((box.top - artworkRestLine) / (viewportHeight - artworkRestLine))
+        : 0;
+      card.style.setProperty("--art-approach", approach.toFixed(3));
+    });
+
+    const incomingProgress = bounds.slice(1).map((next) => (
+      next && next.bottom > 0
+        ? scrollProgress((viewportHeight - next.top) / (viewportHeight * .72))
+        : 0
+    ));
+
+    earlierCards.forEach((card, index) => {
+      const progress = incomingProgress[index] || 0;
+      let depth = 0;
+      for (let i = index; i < incomingProgress.length; i++) depth += incomingProgress[i];
+
+      if (progress > 0) card.style.setProperty("--card-recede", progress.toFixed(3));
+      else card.style.removeProperty("--card-recede");
+      if (depth > 0) card.style.setProperty("--card-depth", depth.toFixed(3));
+      else card.style.removeProperty("--card-depth");
+      card.toggleAttribute("data-receding", depth > 0);
+      totalProgress += progress;
+    });
+    stack.style.setProperty("--stack-settle", (totalProgress / (earlierCards.length || 1)).toFixed(3));
+  }
+
+  function scheduleUpdate() {
+    if (frame === undefined) frame = requestAnimationFrame(updateMotion);
+  }
+
+  const hero = document.querySelector(".home-hero");
+  if (hero) {
+    let glowFrame;
+    let pointerX;
+    let pointerY;
+
+    function moveGlow() {
+      glowFrame = undefined;
+      const { left, top, width, height } = hero.getBoundingClientRect();
+      hero.style.setProperty("--hero-glow-x", `${pointerX - left - width / 2}px`);
+      hero.style.setProperty("--hero-glow-y", `${pointerY - top - height / 2}px`);
+      hero.toggleAttribute("data-pointer-glow", true);
+    }
+
+    function hideGlow() {
+      if (glowFrame !== undefined) cancelAnimationFrame(glowFrame);
+      glowFrame = undefined;
+      hero.removeAttribute("data-pointer-glow");
+    }
+
+    hero.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "touch" || reducedMotion.matches) return;
+      pointerX = event.clientX;
+      pointerY = event.clientY;
+      if (glowFrame === undefined) glowFrame = requestAnimationFrame(moveGlow);
+    }, { passive: true });
+    hero.addEventListener("pointerleave", hideGlow);
+    hero.addEventListener("pointercancel", hideGlow);
+    reducedMotion.addEventListener("change", hideGlow);
+  }
+
+  if ("IntersectionObserver" in window) {
+    const revealThreshold = .14;
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, intersectionRatio }) => {
+        if (intersectionRatio < revealThreshold) return;
+        if (!reducedMotion.matches) target.classList.add("is-revealed");
+        revealObserver.unobserve(target);
+      });
+    }, { threshold: revealThreshold });
+
+    document.querySelectorAll("[data-scroll-reveal]").forEach((section) => revealObserver.observe(section));
+  }
+
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate, { passive: true });
+  window.addEventListener("pageshow", scheduleUpdate);
+  reducedMotion.addEventListener("change", scheduleUpdate);
+  scheduleUpdate();
+})();

@@ -1,5 +1,17 @@
 # AliothDigital website
 
+## Preview the editorial redesign
+
+Serve the repository root with `python -m http.server 8765 --bind 127.0.0.1`
+and visit `http://127.0.0.1:8765/`. The HTML and assets are served directly
+and require no build step or runtime package installation.
+
+Edit `_includes/chrome.inc` to update the shared header, footer, cookie notice
+or meeting dialog, then run `python scripts/sync_chrome.py`. Run
+`python scripts/sync_chrome.py --check` to check all static routes for stale
+markup. See [the redesign audit](docs/redesign-audit.md) for the route
+comparison and release checks.
+
 ## Deploying the technical SEO fixes on Hostinger
 
 The preferred homepage is `https://aliothdigital.com/`. The root `.htaccess`
