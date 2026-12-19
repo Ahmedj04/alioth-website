@@ -12,7 +12,7 @@
   <link rel="icon" href="icons/alioth.png" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=editorial-63" />
+  <link rel="stylesheet" href="css/style.css?v=editorial-72" />
   <script src="js/home-motion.js?v=editorial-3" defer></script>
   <script type="application/ld+json">
 {
@@ -267,7 +267,7 @@
               <img class="capability__art" src="images/alioth-compete.webp?v=2" alt="" width="896" height="1120" loading="lazy" decoding="async">
               <span class="capability__number" aria-hidden="true">01</span>
               <h3 class="capability__name"><a href="services.html#compete">Compete <span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></a></h3>
-              <p class="capability__label">Bid writing &amp; tender management</p>
+              <p class="capability__label">Bid &amp; tender management</p>
               <p class="capability__description">Decide what to bid for, write a response backed by evidence and manage the details through submission.</p>
             </div>
             <div class="capability__content">
@@ -275,7 +275,7 @@
               <h4 class="capability__services-label" id="compete-service-list">Make the opportunity easier to understand, shape and submit.</h4>
               <ul class="capability__services" role="list" aria-labelledby="compete-service-list">
                 <li><a href="tender-analysis.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span class="capability__service-label">Tender analysis</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
-                <li><a href="bid-development.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg><span class="capability__service-label">Bid writing</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="bid-development.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg><span class="capability__service-label">Bid development</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
                 <li><a href="compliance-qa.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span class="capability__service-label">Compliance &amp; QA</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
                 <li><a href="bid-planning-submission.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg><span class="capability__service-label">Bid planning &amp; submission</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
                 <li><a href="upload-tender.html"><svg class="capability__service-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg><span class="capability__service-label">Upload a tender</span><span class="capability__service-arrow" aria-hidden="true">↗</span></a></li>
@@ -358,67 +358,27 @@
       </div>
     </section>
 
-    <section class="section work-preview" id="selected-work" aria-labelledby="work-title">
+    <section class="section clients-section" id="selected-work" aria-labelledby="clients-title">
       <div class="container">
         <div class="section-head" data-scroll-reveal>
-          <div><p class="section-index">Selected work</p><h2 class="title" id="work-title">Websites we’ve built</h2></div>
-        </div>
-        <div class="work-preview__grid">
-          <article class="work-preview__project work-preview__project--medecon" data-scroll-reveal>
-            <div class="work-preview__brand">
-              <img src="images/medecon-logo.png" alt="" width="206" height="48" loading="lazy" decoding="async">
-            </div>
-            <div class="work-preview__story">
-              <p class="meta">Healthcare website</p>
-              <h3>Medecon</h3>
-              <p class="work-preview__description">A website that makes biomedical engineering services and equipment easier to find.</p>
-              <ul class="work-preview__scope" aria-label="Project scope" role="list">
-                <li>Web design</li><li>SEO</li><li>Content</li>
-              </ul>
-              <a class="work-preview__link" href="work.html#medecon" aria-label="View project for Medecon">View project <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="work-preview__project work-preview__project--bkma" data-scroll-reveal>
-            <div class="work-preview__brand">
-              <img src="images/bkma-logo.webp" alt="" width="262" height="250" loading="lazy" decoding="async">
-            </div>
-            <div class="work-preview__story">
-              <p class="meta">Membership website</p>
-              <h3>BKMA</h3>
-              <p class="work-preview__description">A website that makes it easier for members to join, renew and find information.</p>
-              <ul class="work-preview__scope" aria-label="Project scope" role="list">
-                <li>Member portal</li><li>Web design</li><li>Content</li>
-              </ul>
-              <a class="work-preview__link" href="work.html#bkma" aria-label="View project for BKMA">View project <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="work-preview__project work-preview__project--smartflow" data-scroll-reveal>
-            <div class="work-preview__brand">
-              <img src="images/smart-flow-logo.webp" alt="" width="440" height="220" loading="lazy" decoding="async">
-            </div>
-            <div class="work-preview__story">
-              <p class="meta">Engineering website</p>
-              <h3>Smart Flow Engineering</h3>
-              <p class="work-preview__description">A website that showcases engineering capabilities and helps customers get in touch.</p>
-              <ul class="work-preview__scope" aria-label="Project scope" role="list">
-                <li>Web design</li><li>SEO</li><li>Enquiries</li>
-              </ul>
-              <a class="work-preview__link" href="work.html#smartflow" aria-label="View project for Smart Flow Engineering">View project <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-        </div>
-        <div class="work-preview__footer">
-          <div class="work-preview__clients">
-            <p class="meta" id="work-preview-clients">More client work</p>
-            <ul class="client-strip" role="list" aria-labelledby="work-preview-clients">
-              <li><img src="images/docacquire-logo.webp" alt="DocAcquire" width="160" height="50" loading="lazy"></li>
-              <li><img src="images/centennial-logo.webp" alt="Centennial Workshop" width="160" height="50" loading="lazy"></li>
-              <li><img src="images/bonny-arts-logo.webp" alt="Bonny Arts" width="160" height="50" loading="lazy"></li>
-              <li><img src="images/eventezi-logo.webp" alt="eventezi" width="160" height="50" loading="lazy"></li>
-              <li><img src="images/persian-dowry-logo.png" alt="Persian Dowry" width="160" height="50" loading="lazy"></li>
-            </ul>
+          <div>
+            <p class="section-index">Our clients</p>
+            <h2 class="title" id="clients-title">Trusted by</h2>
           </div>
-          <a class="btn dark" href="work.html">View all work <span aria-hidden="true">↗</span></a>
+          <p>UK businesses, membership bodies and specialist teams we support across bids, recruitment and digital.</p>
+        </div>
+        <ul class="clients-grid" role="list" data-scroll-reveal>
+          <li><img src="images/medecon-logo.png" alt="Medecon" width="206" height="48" loading="lazy" decoding="async"></li>
+          <li><img src="images/bkma-logo.webp" alt="BKMA" width="262" height="250" loading="lazy" decoding="async"></li>
+          <li><img src="images/smart-flow-logo.webp" alt="Smart Flow Engineering" width="440" height="220" loading="lazy" decoding="async"></li>
+          <li><img src="images/docacquire-logo.webp" alt="DocAcquire" width="160" height="50" loading="lazy" decoding="async"></li>
+          <li><img src="images/centennial-logo.webp" alt="Centennial Workshop" width="160" height="50" loading="lazy" decoding="async"></li>
+          <li><img src="images/bonny-arts-logo.webp" alt="Bonny Arts" width="160" height="50" loading="lazy" decoding="async"></li>
+          <li><img src="images/eventezi-logo.webp" alt="eventezi" width="160" height="50" loading="lazy" decoding="async"></li>
+          <li><img src="images/persian-dowry-logo.png" alt="Persian Dowry" width="160" height="50" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="clients-footer">
+          <a class="btn" href="work.html">View our work <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -515,7 +475,7 @@
         <div class="section-head reveal" data-scroll-reveal>
           <div>
             <p class="section-index">Insights</p>
-            <h2 class="title">Field notes.</h2>
+            <h2 class="title">Latest guides</h2>
           </div>
           <p>
             Practical guidance on UK tenders, recruitment and digital growth.
@@ -730,23 +690,40 @@
       <div>
         <h2>Get in touch</h2>
         <address class="footer-contact">
-          <a href="mailto:hello@aliothdigital.com">hello@aliothdigital.com</a>
-          <a href="tel:+442046524534">+44 2046524534</a>
-          <span>86–90 Paul Street, London EC2A 4NE</span>
+          <a href="mailto:hello@aliothdigital.com">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>hello@aliothdigital.com</span>
+          </a>
+          <a href="tel:+442046524534">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>+44 2046524534</span>
+          </a>
+          <span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>86–90 Paul Street, London EC2A 4NE</span>
+          </span>
         </address>
         <nav class="footer-socials" aria-label="Social media">
           <a href="https://www.linkedin.com/company/aliothdigitalstudios/" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
               <path fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1.5 7.5h3v9h-3v-9Zm1.5-5a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3Zm3.5 5h2.85v1.2c.6-.95 1.55-1.4 2.8-1.4 2.6 0 3.35 1.65 3.35 3.9v5.3h-3v-4.8c0-1.1-.25-1.95-1.4-1.95-1.1 0-1.6.8-1.6 1.95v4.8h-3v-9Z" />
             </svg>
           </a>
           <a href="https://www.facebook.com/profile.php?id=100078944193031" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
               <path d="M14.2 21.5v-8.2h2.9l.45-3.25H14.2V7.9c0-.95.27-1.6 1.67-1.6h1.8V3.4a21 21 0 0 0-2.6-.15c-2.58 0-4.35 1.57-4.35 4.47v2.33H7.8v3.25h2.92v8.2h3.48Z" />
             </svg>
           </a>
           <a href="https://www.instagram.com/aliothdigitalstudios/" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
               <rect x="3" y="3" width="18" height="18" rx="5" />
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.5" cy="6.6" r="1" fill="currentColor" stroke="none" />
