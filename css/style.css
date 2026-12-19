@@ -529,25 +529,27 @@ summary::-webkit-details-marker { display: none; }
 .capability--grow .capability__name { font-size: clamp(2.8rem, 7.6vw, 6.75rem); }
 .capability__name a { display: inline-flex; align-items: center; gap: .65rem; max-width: 100%; text-decoration: none; transition: color .22s var(--ease); }
 .capability__name a span {
-  display: inline-grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   width: clamp(2.1rem, 3.2vw, 2.85rem);
   height: clamp(2.1rem, 3.2vw, 2.85rem);
   border: 1px solid color-mix(in srgb, var(--pillar-accent) 42%, transparent);
   border-radius: .65rem;
   background: color-mix(in srgb, var(--pillar-accent) 14%, rgb(5 19 40 / .35));
   color: var(--pillar-accent);
-  font-size: clamp(1rem, 1.4vw, 1.25rem);
   line-height: 1;
-  transition: transform .22s var(--ease), background .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+  transition: background .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
 }
+.capability__name a span svg { display: block; transition: transform .22s var(--ease); }
 .capability__name a:hover { color: var(--white); }
 .capability__name a:hover span {
-  transform: translate(.16rem, -.16rem);
   border-color: var(--pillar-accent);
   background: var(--pillar-accent);
   color: var(--navy-deep);
 }
+.capability__name a:hover span svg { transform: translate(.1rem, -.1rem); }
 .capability__label {
   font-size: clamp(1.02rem, 1.45vw, 1.22rem);
   font-weight: 700;
