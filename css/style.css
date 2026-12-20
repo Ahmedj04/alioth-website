@@ -141,12 +141,13 @@ summary::-webkit-details-marker { display: none; }
 .primary-nav a[aria-current]:not(:hover) { text-decoration: underline; }
 .header-contact {
   padding: .55rem 1rem;
-  border: 1px solid rgb(255 255 255 / .28);
+  border: 1px solid var(--orange);
   border-radius: .55rem;
-  background: rgb(255 255 255 / .05);
+  background: var(--orange);
+  color: #fff;
   transition: color .22s, background .22s, border-color .22s;
 }
-.header-contact:hover { border-color: var(--cyan); background: rgb(0 205 255 / .12); color: var(--cyan); }
+.header-contact:is(:hover, :focus-visible) { border-color: var(--cyan); background: var(--cyan); color: #fff; }
 .menu-trigger { display: flex; align-items: center; justify-content: space-between; gap: .65rem; min-height: 2.75rem; padding-inline: .2rem; font-size: .875rem; font-weight: 700; }
 .menu-trigger:hover, .site-menu.is-open .menu-trigger { color: var(--cyan); }
 @media (min-width: 821px) {
