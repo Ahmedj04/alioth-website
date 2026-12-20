@@ -87,19 +87,6 @@
     if (frame === undefined) frame = requestAnimationFrame(updateMotion);
   }
 
-  if ("IntersectionObserver" in window) {
-    const revealThreshold = .14;
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(({ target, intersectionRatio }) => {
-        if (intersectionRatio < revealThreshold) return;
-        if (!reducedMotion.matches) target.classList.add("is-revealed");
-        revealObserver.unobserve(target);
-      });
-    }, { threshold: revealThreshold });
-
-    document.querySelectorAll("[data-scroll-reveal]").forEach((section) => revealObserver.observe(section));
-  }
-
   window.addEventListener("scroll", scheduleUpdate, { passive: true });
   window.addEventListener("resize", scheduleUpdate, { passive: true });
   window.addEventListener("pageshow", scheduleUpdate);

@@ -1,6 +1,52 @@
 (() => {
   "use strict";
 
+  // Animate content independently of section backgrounds and sticky cards.
+  if ("IntersectionObserver" in window && Element.prototype.animate) {
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    const active = new Set();
+    const observer = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        observer.unobserve(target);
+        if (reduced.matches || target.matches(":focus-within")) continue;
+        if (target.hasAttribute("data-scroll-reveal")) {
+          target.classList.add("is-revealed");
+          continue;
+        }
+        const animation = target.animate([
+          { opacity: 0.25, translate: "0 clamp(20px, 4vh, 40px)" },
+          { opacity: 1, translate: "0 0" }
+        ], { duration: 680, easing: "cubic-bezier(.2,.75,.2,1)" });
+        active.add(animation);
+        animation.onfinish = animation.oncancel = () => active.delete(animation);
+      }
+    });
+
+    reduced.addEventListener("change", () => {
+      if (reduced.matches) active.forEach(animation => animation.cancel());
+    });
+
+    function observeContent(element) {
+      const bounds = element.getBoundingClientRect();
+      if (bounds.top >= innerHeight || bounds.bottom <= 0) observer.observe(element);
+    }
+
+    document.querySelectorAll("main > section, footer.footer").forEach(section => {
+      const container = section.querySelector(":scope > .container") || section;
+      if (container.hasAttribute("data-scroll-reveal")) {
+        observeContent(container);
+      } else if (section.querySelector("[data-scroll-reveal]")) {
+        container.querySelectorAll(":scope > :not(.capability-stack)").forEach(observeContent);
+      } else if (section.matches(".blog-index")) {
+        section.querySelectorAll(".blog-card, .blog-featured").forEach(observeContent);
+      } else {
+        observeContent(container);
+      }
+    });
+    document.querySelectorAll(".article-content > h2, main section section").forEach(observeContent);
+  }
+
   const menu = document.querySelector("[data-site-menu]");
   if (menu) {
     const trigger = menu.querySelector("summary");
