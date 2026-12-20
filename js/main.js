@@ -11,6 +11,49 @@
     let closeTimer;
     let closeFinishTimer;
 
+    const grid = menu.querySelector(".menu-grid");
+    if (grid) {
+      const shortcuts = document.createElement("div");
+      shortcuts.className = "mobile-shortcuts";
+      document.querySelectorAll(".primary-nav a").forEach(link => {
+        const shortcut = document.createElement("a");
+        shortcut.href = link.href;
+        shortcut.textContent = link.textContent.trim();
+        if (link.pathname === location.pathname) shortcut.setAttribute("aria-current", "page");
+        shortcuts.append(shortcut);
+      });
+      if (shortcuts.childElementCount) grid.prepend(shortcuts);
+
+      const toggles = [];
+      grid.querySelectorAll(".menu-capability").forEach((group, index) => {
+        const heading = group.querySelector(".menu-heading");
+        const links = group.querySelector(".menu-links");
+        if (!heading || !links) return;
+        const label = ["Bid & tenders", "Recruitment", "Digital & IT"][index];
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "mobile-service";
+        links.id ||= "mobile-services-" + index;
+        button.setAttribute("aria-controls", links.id);
+        button.setAttribute("aria-expanded", "false");
+        button.append(heading.querySelector(".menu-icon-badge").cloneNode(true), label);
+        const overview = document.createElement("a");
+        overview.className = "menu-item mobile-overview";
+        overview.href = heading.href;
+        overview.textContent = "View all " + label + " services";
+        links.append(overview);
+        group.prepend(button);
+        toggles.push(button);
+        button.addEventListener("click", () => {
+          const expand = button.getAttribute("aria-expanded") === "false";
+          toggles.forEach(toggle => toggle.setAttribute("aria-expanded", String(expand && toggle === button)));
+          if (button.getBoundingClientRect().top < panel.getBoundingClientRect().top) {
+            panel.scrollTop = 0;
+          }
+        });
+      });
+    }
+
     const isMenuOpen = () => menu.classList.contains("is-open");
 
     const setMenuOpen = (open) => {
