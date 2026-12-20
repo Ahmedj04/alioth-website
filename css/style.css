@@ -21,6 +21,7 @@
   --navy: #003580;
   --cyan: #00CDFF;
   --orange: #FF6600;
+  --orange-hover: #C94B00;
   --slate: #5C6B7A;
   --night: #051328;
   --paper: #F7F8F7;
@@ -113,7 +114,12 @@ summary::-webkit-details-marker { display: none; }
 .btn:hover { border-color: var(--navy); background: var(--navy); color: var(--white); }
 .btn.primary { background: var(--orange); border-color: var(--orange); }
 .btn.primary, .btn.primary:hover, .btn.primary :is(span, svg) { color: #fff; }
-.btn.primary:hover { background: var(--cyan); border-color: var(--cyan); }
+.btn.primary:is(:hover, :focus-visible),
+.header-contact:is(:hover, :focus-visible) {
+  background: var(--orange-hover);
+  border-color: var(--orange-hover);
+  color: #fff;
+}
 .btn.ghost, .btn.ghostline { background: transparent; border-color: currentColor; color: inherit; box-shadow: none; }
 .btn.ghost:hover, .btn.ghostline:hover { background: var(--navy-deep); border-color: var(--navy-deep); color: var(--white); }
 .dark .btn.ghost, .dark .btn.ghostline { border-color: rgb(255 255 255 / .28); background: rgb(255 255 255 / .05); color: var(--white); }
@@ -134,11 +140,21 @@ summary::-webkit-details-marker { display: none; }
 .site-header { position: sticky; top: 0; z-index: 5; background: var(--night); color: var(--white); border-bottom: 1px solid #35485D; }
 .header-inner { display: flex; gap: clamp(.7rem, 2.1vw, 2.1rem); align-items: center; min-height: var(--header-height); }
 .site-brand { display: flex; align-items: center; flex: 0 0 auto; margin-inline-start: -.45rem; }
-.site-brand img { width: clamp(7rem, 11.4vw, 10rem); }
+.site-brand img { width: clamp(7rem, 12.3vw, 10.75rem); }
 .primary-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 3rem); margin-inline: auto; }
 .primary-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .875rem; font-weight: 650; text-decoration: none; }
-.primary-nav a:is(:hover, [aria-current], [aria-expanded="true"]) { color: var(--cyan); }
-.primary-nav a[aria-current]:not(:hover) { text-decoration: underline; }
+.primary-nav a { position: relative; transition: color .2s ease; }
+.primary-nav a:is([aria-current], :hover, :focus-visible, [aria-expanded="true"]) { color: var(--cyan); }
+.primary-nav a[aria-current]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset-inline: 0;
+  top: calc(50% + 1rem);
+  height: 3px;
+  background: var(--cyan);
+  border-radius: 3px;
+}
 .header-contact {
   padding: .55rem 1rem;
   border: 1px solid var(--orange);
@@ -147,7 +163,6 @@ summary::-webkit-details-marker { display: none; }
   color: #fff;
   transition: color .22s, background .22s, border-color .22s;
 }
-.header-contact:is(:hover, :focus-visible) { border-color: var(--cyan); background: var(--cyan); color: #fff; }
 .menu-trigger { display: flex; align-items: center; justify-content: space-between; gap: .65rem; min-height: 2.75rem; padding-inline: .2rem; font-size: .875rem; font-weight: 700; }
 .menu-trigger:hover, .site-menu.is-open .menu-trigger { color: var(--cyan); }
 @media (min-width: 821px) {
@@ -2394,3 +2409,35 @@ a.sector:is(:hover, :focus-visible) { border-color: var(--navy); }
 .privacy-copy p + p { margin-top: 1rem; }
 
 .home-hero h1.legal-title span { display: inline-block; }
+
+.header-utility {
+  background: var(--night);
+  color: #edf6ff;
+}
+.header-utility .container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(.625rem, 2.5vw, 1.25rem);
+}
+.header-utility a {
+  display: inline-flex;
+  align-items: center;
+  gap: .48rem;
+  min-height: 2.25rem;
+  font-size: clamp(.75rem, 3.4vw, .84rem);
+  font-weight: 650;
+  text-decoration: none;
+  transition: color .2s;
+}
+.header-utility a + a::before {
+  content: "";
+  height: 1rem;
+  border-left: 1px solid #496078;
+  margin-right: clamp(.125rem, 2vw, .75rem);
+}
+.header-utility svg, .header-utility a:is(:hover, :focus-visible) { color: var(--cyan); }
+@media (max-width: 30rem) {
+  .header-utility .container { justify-content: center; }
+  .header-utility a { min-height: 2.625rem; gap: .35rem; }
+}
