@@ -1,5 +1,6 @@
 <!-- site-header:start -->
 <a class="skip-link" href="#main-content">Skip to content</a>
+<a class="consultation-banner" href="/contact.html#book-meeting">Book a free 30-minute consultation <span aria-hidden="true">&#8599;</span></a>
 <div class="header-utility">
   <div class="container">
     <a href="tel:+442046524534">
