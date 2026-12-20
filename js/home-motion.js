@@ -1,12 +1,43 @@
 (() => {
   "use strict";
 
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const hero = document.querySelector(".home-hero");
+  if (hero) {
+    let glowFrame;
+    let pointerX;
+    let pointerY;
+
+    function moveGlow() {
+      glowFrame = undefined;
+      const { left, top, width, height } = hero.getBoundingClientRect();
+      hero.style.setProperty("--hero-glow-x", `${pointerX - left - width / 2}px`);
+      hero.style.setProperty("--hero-glow-y", `${pointerY - top - height / 2}px`);
+      hero.toggleAttribute("data-pointer-glow", true);
+    }
+
+    function hideGlow() {
+      if (glowFrame !== undefined) cancelAnimationFrame(glowFrame);
+      glowFrame = undefined;
+      hero.removeAttribute("data-pointer-glow");
+    }
+
+    hero.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "touch" || reducedMotion.matches) return;
+      pointerX = event.clientX;
+      pointerY = event.clientY;
+      if (glowFrame === undefined) glowFrame = requestAnimationFrame(moveGlow);
+    }, { passive: true });
+    hero.addEventListener("pointerleave", hideGlow);
+    hero.addEventListener("pointercancel", hideGlow);
+    reducedMotion.addEventListener("change", hideGlow);
+  }
+
   const stack = document.querySelector(".capability-stack");
   if (!stack) return;
 
   const cards = Array.from(stack.children);
   const earlierCards = cards.slice(0, -1);
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let frame;
 
   function scrollProgress(value) {
@@ -54,37 +85,6 @@
 
   function scheduleUpdate() {
     if (frame === undefined) frame = requestAnimationFrame(updateMotion);
-  }
-
-  const hero = document.querySelector(".home-hero");
-  if (hero) {
-    let glowFrame;
-    let pointerX;
-    let pointerY;
-
-    function moveGlow() {
-      glowFrame = undefined;
-      const { left, top, width, height } = hero.getBoundingClientRect();
-      hero.style.setProperty("--hero-glow-x", `${pointerX - left - width / 2}px`);
-      hero.style.setProperty("--hero-glow-y", `${pointerY - top - height / 2}px`);
-      hero.toggleAttribute("data-pointer-glow", true);
-    }
-
-    function hideGlow() {
-      if (glowFrame !== undefined) cancelAnimationFrame(glowFrame);
-      glowFrame = undefined;
-      hero.removeAttribute("data-pointer-glow");
-    }
-
-    hero.addEventListener("pointermove", (event) => {
-      if (event.pointerType === "touch" || reducedMotion.matches) return;
-      pointerX = event.clientX;
-      pointerY = event.clientY;
-      if (glowFrame === undefined) glowFrame = requestAnimationFrame(moveGlow);
-    }, { passive: true });
-    hero.addEventListener("pointerleave", hideGlow);
-    hero.addEventListener("pointercancel", hideGlow);
-    reducedMotion.addEventListener("change", hideGlow);
   }
 
   if ("IntersectionObserver" in window) {

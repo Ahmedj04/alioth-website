@@ -228,6 +228,13 @@
       if (current === activeLink) return;
       activeLink?.removeAttribute("aria-current");
       current?.setAttribute("aria-current", "location");
+      const list = current?.closest("ol");
+      if (list && list.scrollHeight > list.clientHeight && !list.matches(":focus-within")) {
+        const item = current.getBoundingClientRect();
+        const bounds = list.getBoundingClientRect();
+        if (item.bottom > bounds.bottom) list.scrollTop += item.bottom - bounds.bottom + 4;
+        else if (item.top < bounds.top) list.scrollTop -= bounds.top - item.top + 4;
+      }
       activeLink = current;
     }
 
