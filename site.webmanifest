@@ -1,6 +1,6 @@
 {
-  "name": "AliothDigital",
-  "short_name": "AliothDigital",
+  "name": "Alioth Digital",
+  "short_name": "Alioth Digital",
   "icons": [{ "src": "icons/alioth.png", "sizes": "64x64", "type": "image/png" }],
   "theme_color": "#001B3A",
   "background_color": "#001B3A",

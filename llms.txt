@@ -1,6 +1,6 @@
-# AliothDigital
+# Alioth Digital
 
-> AliothDigital Studios is a London-based business helping UK organisations
+> Alioth Digital Studios is a London-based business helping UK organisations
 > in three ways: COMPETE (bid & tender management), BUILD (recruitment &
 > IT staffing), and GROW (digital marketing, web/software development, AI &
 > automation, IT support, and creative/content services). The company
@@ -9,7 +9,7 @@
 
 ## Company
 
-- [About](https://aliothdigital.com/about.html): Who AliothDigital is and how the COMPETE/BUILD/GROW model works.
+- [About](https://aliothdigital.com/about.html): Who Alioth Digital is and how the COMPETE/BUILD/GROW model works.
 - [Services overview](https://aliothdigital.com/services.html): The three routes (COMPETE, BUILD, GROW) and the specialist services behind each.
 - [Work](https://aliothdigital.com/work.html): Selected client case studies (Medecon, BKMA, Smart Flow Engineering, DocAcquire, Centennial Workshop, Bonny Arts, eventezi, Persian Dowry).
 - [Insights](https://aliothdigital.com/insights.html): Short practical articles on bidding, hiring and digital work.

@@ -1,4 +1,4 @@
-# AliothDigital website
+# Alioth Digital website
 
 ## Preview the editorial redesign
 
