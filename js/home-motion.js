@@ -93,3 +93,31 @@
   reducedMotion.addEventListener("change", scheduleUpdate);
   scheduleUpdate();
 })();
+
+(() => {
+  const grid = document.querySelector(".home-results dl");
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  if (!grid || motion.matches || !("IntersectionObserver" in window)) return;
+
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    if (motion.matches) return;
+    const values = Array.from(grid.querySelectorAll("dd"), node => {
+      const label = node.textContent;
+      return { node, label, value: parseFloat(label), digits: label.includes(".") ? 1 : 0 };
+    });
+    const start = performance.now();
+    function tick(now) {
+      const progress = motion.matches ? 1 : Math.min(1, Math.max(0, now - start) / 950);
+      const eased = 1 - (1 - progress) ** 3;
+      for (const { node, label, value, digits } of values) {
+        node.textContent = progress === 1 ? label :
+          (label.startsWith("+") ? "+" : "") + (value * eased).toFixed(digits) + "%";
+      }
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }, { threshold: 0.15 });
+  observer.observe(grid);
+})();
