@@ -275,43 +275,6 @@
       </div>
     </section>
 
-    <section class="section dark" id="upload">
-      <div class="container">
-        <div class="upload-layout">
-          <div>
-            <span class="kicker">COMPETE &middot; Upload a tender</span>
-            <h2 class="title">Send us your tender documents.</h2>
-            <p style="color:#b6c1c6;max-width:580px">Upload an RFP, ITT, tender pack, framework document or scope. Tell
-              us the deadline and what you want help with. The form sends the attachment to our business email through
-              FormSubmit.</p>
-            <p style="color:#8f9da3;font-size:.8rem">Maximum 15 MB. Accepted: PDF, DOC, DOCX, XLS, XLSX, ZIP. Do not
-              upload classified material, special-category personal data or information you are not authorised to share.
-            </p>
-          </div>
-          <form action="https://formsubmit.co/hello@aliothdigital.com" class="form" data-validate
-            enctype="multipart/form-data" method="POST">
-            <input name="_subject" type="hidden" value="Tender upload &mdash; Alioth Digital">
-            <input name="_captcha" type="hidden" value="false">
-            <input name="_template" type="hidden" value="table">
-            <input name="_next" type="hidden" value="https://aliothdigital.com/thank-you.html">
-            <input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text">
-            <div class="field"><label for="tenderName">Name *</label><input id="tenderName" autocomplete="name" name="name" required></div>
-            <div class="field"><label for="tenderEmail">Email *</label><input id="tenderEmail" autocomplete="email" name="email" required
-                type="email"></div>
-            <div class="field"><label for="deadline">Tender deadline</label><input id="deadline" name="deadline"
-                type="date"></div>
-            <div class="field">
-              <label for="tenderFile">Tender file *</label>
-              <input accept=".pdf,.doc,.docx,.xls,.xlsx,.zip" id="tenderFile" aria-describedby="fileHelp fileName" name="attachment" required type="file">
-              <p class="file-note" id="fileHelp">PDF, DOC, DOCX, XLS, XLSX or ZIP · 15 MB maximum.</p>
-              <p class="file-note" id="fileName" role="status"></p>
-            </div>
-            <button class="btn primary" type="submit">Upload tender &rarr;</button>
-          </form>
-        </div>
-      </div>
-    </section>
-
   </main>
 
 <footer class="footer">
