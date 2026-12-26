@@ -1,47 +1,63 @@
-# Alioth Digital
+# Alioth Digital Studios
 
-> Alioth Digital Studios is a London-based business helping UK organisations
-> in three ways: COMPETE (bid & tender management), BUILD (recruitment &
-> IT staffing), and GROW (digital marketing, web/software development, AI &
-> automation, IT support, and creative/content services). The company
-> favours clear scope, visible ownership and practical delivery over
-> agency jargon.
+> Alioth Digital Studios is a UK consultancy based in London. We help organisations prepare bids and tenders, recruit specialists, and develop websites, software and digital marketing campaigns.
 
 ## Company
 
-- [About](https://aliothdigital.com/about.html): Who Alioth Digital is and how the COMPETE/BUILD/GROW model works.
-- [Services overview](https://aliothdigital.com/services.html): The three routes (COMPETE, BUILD, GROW) and the specialist services behind each.
-- [Work](https://aliothdigital.com/work.html): Selected client case studies (Medecon, BKMA, Smart Flow Engineering, DocAcquire, Centennial Workshop, Bonny Arts, eventezi, Persian Dowry).
-- [Insights](https://aliothdigital.com/insights.html): Short practical articles on bidding, hiring and digital work.
-- [Contact](https://aliothdigital.com/contact.html): Enquiry form, tender upload, meeting booking, office details.
+- [Alioth Digital](https://aliothdigital.com/) - Overview of our services and selected project results.
+- [About us](https://aliothdigital.com/about.html) - Our story and approach to working with UK organisations.
+- [All services](https://aliothdigital.com/services.html) - Compare bid writing, recruitment and digital services.
+- [Our work](https://aliothdigital.com/work.html) - Website restructuring for Medecon, website management and ticket sales for BKMA, and website maintenance, social media and SEO for Smart Flow Engineering.
+- [Contact us](https://aliothdigital.com/contact.html) - Send an enquiry or book a free 30-minute consultation.
 
-## COMPETE — Bid & Tender Management
+## Compete - Bids and tenders
 
-- [Bid & Tender Management](https://aliothdigital.com/bid-development.html): Opportunity review, tender analysis, proposal development, compliance mapping, QA and submission readiness for UK public/private/third-sector procurement.
-- [Upload a Tender](https://aliothdigital.com/upload-tender.html): Direct form to send a tender pack, deadline and requirement for review.
+- [Tender analysis](https://aliothdigital.com/tender-analysis.html) - Review eligibility, scoring criteria, evidence gaps and risks before deciding whether to bid.
+- [Bid development](https://aliothdigital.com/bid-development.html) - Plan and write tender responses using evidence from previous work.
+- [Compliance and quality assurance](https://aliothdigital.com/compliance-qa.html) - Check drafts against buyer instructions and mandatory requirements.
+- [Bid planning and submission](https://aliothdigital.com/bid-planning-submission.html) - Coordinate contributors, deadlines, approvals and final submission checks.
+- [Upload a tender](https://aliothdigital.com/upload-tender.html) - Share tender documents and the deadline for review.
 
-## BUILD — Recruitment & Talent
+## Build - Recruitment and staffing
 
-- [Recruitment & IT Staffing](https://aliothdigital.com/recruitment.html): Role definition, targeted sourcing, screening, shortlisting and IT/technology staffing.
+- [Recruitment](https://aliothdigital.com/recruitment.html) - Define roles, shortlist candidates and coordinate interviews.
+- [IT staffing](https://aliothdigital.com/it-staffing.html) - Find specialists in software, cloud, cyber security, data and IT support.
+- [Talent sourcing](https://aliothdigital.com/talent-sourcing.html) - Identify and approach suitable candidates.
+- [Candidate screening](https://aliothdigital.com/candidate-screening.html) - Review CVs and screen candidates against agreed criteria.
+- [Contract staffing](https://aliothdigital.com/contract-staffing.html) - Find temporary, fixed-term and project staff.
 
-## GROW — Digital, Software & IT
+## Grow - Digital and IT
 
-- [Software & IT Services (overview)](https://aliothdigital.com/software-it-services.html): The GROW practice umbrella covering all services below.
-- [Digital Marketing](https://aliothdigital.com/digital-marketing.html): SEO, content, paid campaigns, analytics, social and email marketing.
-- [Web & Software Development](https://aliothdigital.com/web-development.html): Websites, e-commerce, WordPress, custom front-end, API integrations.
-- [Web & IT Support](https://aliothdigital.com/web-maintenance.html): Ongoing maintenance, security updates, backups, monitoring, performance.
-- [AI & Automation](https://aliothdigital.com/ai-solutions.html): AI assistants, workflow automation, knowledge search, LLM integration, human-in-the-loop systems.
-- [Graphic Design / Creative & Content](https://aliothdigital.com/graphic-design.html): Brand identity, presentation decks, brochures, campaign assets.
-- [Video Editing](https://aliothdigital.com/video-editing.html): Social, corporate and product video editing, motion graphics.
-- [WordPress & Integrations](https://aliothdigital.com/wordpress-plugins.html): Custom plugins, payment gateways, CRM integrations, workflow automation.
+- [Digital marketing](https://aliothdigital.com/digital-marketing.html) - SEO, content, paid advertising, social media, email and analytics.
+- [Web development](https://aliothdigital.com/web-development.html) - Business websites, membership platforms and online shops.
+- [AI and automation](https://aliothdigital.com/ai-solutions.html) - Automate repetitive tasks and help teams find information.
+- [Software and IT services](https://aliothdigital.com/software-it-services.html) - Custom software development, internal applications, systems integration and ongoing technical support.
+- [Creative and content](https://aliothdigital.com/graphic-design.html) - Brand identity, graphic design, presentations and video content.
 
-## Legal
+## Insights
 
-- [Privacy](https://aliothdigital.com/privacy.html)
-- [Terms](https://aliothdigital.com/terms.html)
+- [All insights](https://aliothdigital.com/blog.html) - Practical guides for UK businesses.
+- [How to Find UK Construction Tenders](https://aliothdigital.com/blog/how-to-find-uk-construction-tenders.html)
+- [Bid Writing Examples for UK Tenders](https://aliothdigital.com/blog/bid-writing-examples.html)
+- [How to Find UK Government Tenders](https://aliothdigital.com/blog/how-to-find-public-sector-tenders-uk.html)
+- [How to Win Groundworks Tenders in the UK](https://aliothdigital.com/blog/how-to-win-groundworks-tenders-uk.html)
+- [UK Infrastructure Pipeline: 2026 Update](https://aliothdigital.com/blog/uk-construction-infrastructure-pipeline-2026.html)
+- [Social Value in UK Tenders | A Practical Guide for Bidders](https://aliothdigital.com/blog/social-value-in-uk-tenders.html)
+- [Keyword Research for SEO: A Practical 10-Step Guide](https://aliothdigital.com/blog/keyword-research-for-seo.html)
+- [How to Write a Winning Tender Response: UK Guide & Example](https://aliothdigital.com/blog/winning-tender-response.html)
+- [Tender Response Checklist for UK Businesses](https://aliothdigital.com/blog/tender-response-checklist.html)
+- [Should You Outsource Bid Writing? Pros and Cons](https://aliothdigital.com/blog/bid-writing-service-vs-writing-yourself.html)
+- [5 UK Public Sector Tender Tips for Stronger Bids](https://aliothdigital.com/blog/public-sector-tender-tips.html)
+- [5 Common Bid Writing Mistakes and How to Avoid Them](https://aliothdigital.com/blog/bid-writing-mistakes.html)
+
+## Legal and accessibility
+
+- [Privacy policy](https://aliothdigital.com/privacy.html)
+- [Terms of use](https://aliothdigital.com/terms.html)
 - [Accessibility](https://aliothdigital.com/accessibility.html)
 
 ## Contact
 
-Alioth Digital Studios, 86–90 Paul Street, London EC2A 4NE, United Kingdom.
-Email: hello@aliothdigital.com
+- Email: hello@aliothdigital.com
+- Phone: +44 20 4652 4534
+- Address: 86-90 Paul Street, London EC2A 4NE, United Kingdom
