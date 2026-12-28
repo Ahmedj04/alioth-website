@@ -254,7 +254,8 @@
   const fileNote = document.getElementById("fileName");
   if (file && fileNote) {
     const extensions = new Set(file.accept.toLowerCase().split(","));
-    const maxSize = 15 * 1024 * 1024;
+    const maxSizeMb = 10;
+    const bytesPerMb = 1_000_000;
     const validateFile = () => {
       const attachment = file.files[0];
       let error = "";
@@ -262,15 +263,15 @@
         const extension = attachment.name.slice(attachment.name.lastIndexOf(".")).toLowerCase();
         if (!extensions.has(extension) || !attachment.name.includes(".")) {
           error = "Choose a PDF, DOC, DOCX, XLS, XLSX or ZIP file.";
-        } else if (attachment.size > maxSize) {
-          error = "Choose a file no larger than 15 MB.";
+        } else if (attachment.size > maxSizeMb * bytesPerMb) {
+          error = "Choose a file no larger than " + maxSizeMb + " MB.";
         }
       }
       file.setCustomValidity(error);
       if (error) file.setAttribute("aria-invalid", "true");
       else file.removeAttribute("aria-invalid");
       fileNote.textContent = error || (attachment
-        ? attachment.name + " · " + (attachment.size / 1024 / 1024).toFixed(2) + " MB"
+        ? attachment.name + " · " + (attachment.size / bytesPerMb).toFixed(2) + " MB"
         : "");
     };
     file.addEventListener("change", validateFile);
