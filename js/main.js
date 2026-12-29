@@ -58,6 +58,79 @@
     let closeFinishTimer;
 
     const grid = menu.querySelector(".menu-grid");
+    const bidLink = menu.querySelector('.menu-item[href="/bid-development.html"]');
+    const branch = document.createElement("div");
+    const sectorToggle = document.createElement("button");
+    const sectors = document.createElement("div");
+    let sectorTimer;
+
+    function showSectors(open) {
+      clearTimeout(sectorTimer);
+      sectors.hidden = !open;
+      sectorToggle.setAttribute("aria-expanded", String(open));
+    }
+
+    if (bidLink) {
+      branch.className = "bid-branch";
+      sectorToggle.type = "button";
+      sectorToggle.className = "sector-toggle";
+      sectorToggle.setAttribute("aria-label", "Bid writing by sector");
+      sectors.className = "sector-links";
+      sectors.id = "bid-sector-links";
+      sectorToggle.setAttribute("aria-controls", sectors.id);
+      showSectors(false);
+      const menuIcon = bidLink.querySelector("svg.menu-item__icon");
+      for (const [path, label, iconPath] of [
+        ["/construction-bid-writing.html", "Construction bid writing",
+          "M3 21h10M6 21V3h4v18M6 3 2 8h20L10 3M6 8l4 4-4 4 4 5M18 8v5a2 2 0 1 1-2 2"],
+        ["/healthcare-bid-writing.html", "Healthcare & NHS bid writing",
+          "M8 6V3h8v3M4 6h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM12 10v7M8.5 13.5h7"],
+      ]) {
+        const link = document.createElement("a");
+        link.className = "menu-item";
+        link.href = path;
+        if (menuIcon) {
+          const icon = menuIcon.cloneNode(false);
+          const shape = document.createElementNS(icon.namespaceURI, "path");
+          shape.setAttribute("d", iconPath);
+          icon.append(shape);
+          link.append(icon);
+        }
+        link.append(label);
+        if (location.pathname === path) link.setAttribute("aria-current", "page");
+        sectors.append(link);
+      }
+      bidLink.replaceWith(branch);
+      branch.append(bidLink, sectorToggle, sectors);
+      sectorToggle.addEventListener("click", () => showSectors(sectors.hidden));
+      branch.addEventListener("pointerenter", event => {
+        if (!desktopQuery.matches || event.pointerType !== "mouse") return;
+        clearTimeout(sectorTimer);
+        sectorTimer = setTimeout(() => showSectors(true), 140);
+      });
+      branch.addEventListener("pointerleave", event => {
+        if (!desktopQuery.matches || event.pointerType !== "mouse") return;
+        clearTimeout(sectorTimer);
+        if (!sectors.contains(document.activeElement)) {
+          sectorTimer = setTimeout(() => showSectors(false), 180);
+        }
+      });
+      branch.addEventListener("focusout", event => {
+        if (!branch.contains(event.relatedTarget)) showSectors(false);
+      });
+      branch.addEventListener("keydown", event => {
+        if (event.key === "ArrowRight" && !sectors.contains(event.target)) {
+          event.preventDefault();
+          showSectors(true);
+          sectors.firstElementChild.focus();
+        } else if (event.key === "ArrowLeft" && !sectors.hidden) {
+          event.preventDefault();
+          sectorToggle.focus();
+          showSectors(false);
+        }
+      });
+    }
+
     if (grid) {
       const shortcuts = document.createElement("div");
       shortcuts.className = "mobile-shortcuts";
@@ -91,6 +164,7 @@
         group.prepend(button);
         toggles.push(button);
         button.addEventListener("click", () => {
+          showSectors(false);
           const expand = button.getAttribute("aria-expanded") === "false";
           toggles.forEach(toggle => toggle.setAttribute("aria-expanded", String(expand && toggle === button)));
           if (button.getBoundingClientRect().top < panel.getBoundingClientRect().top) {
@@ -112,6 +186,7 @@
         menu.classList.add("is-open");
         servicesLink?.setAttribute("aria-expanded", "true");
       } else {
+        showSectors(false);
         menu.classList.remove("is-open");
         servicesLink?.setAttribute("aria-expanded", "false");
         if (reducedMotionQuery.matches) {
@@ -145,6 +220,18 @@
     if (servicesLink && panel) {
       servicesLink.setAttribute("aria-expanded", "false");
       servicesLink.setAttribute("aria-haspopup", "true");
+      servicesLink.addEventListener("keydown", event => {
+        if (!desktopQuery.matches || event.key !== "ArrowDown") return;
+        event.preventDefault();
+        cancelClose();
+        setMenuOpen(true);
+        panel.querySelector(".menu-heading")?.focus();
+      });
+      menu.addEventListener("focusout", event => {
+        if (desktopQuery.matches && event.relatedTarget && !menu.contains(event.relatedTarget)) {
+          setMenuOpen(false);
+        }
+      });
       servicesLink.addEventListener("pointerenter", () => {
         if (!desktopQuery.matches) return;
         cancelClose();
@@ -159,7 +246,7 @@
         cancelClose();
       });
       panel.addEventListener("pointerleave", () => {
-        if (!desktopQuery.matches) return;
+        if (!desktopQuery.matches || menu.querySelector(":focus-visible")) return;
         scheduleClose();
       });
     }
@@ -177,6 +264,11 @@
     });
     document.addEventListener("keydown", (event) => {
       if (event.key !== "Escape" || !(menu.open || isMenuOpen())) return;
+      if (bidLink && !sectors.hidden) {
+        if (branch.contains(document.activeElement)) sectorToggle.focus();
+        showSectors(false);
+        return;
+      }
       const focusInMenu = menu.contains(document.activeElement);
       cancelClose();
       setMenuOpen(false);
